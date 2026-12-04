@@ -7,10 +7,9 @@ It is built from about 1,600 test images, each compared with its exact prompt to
 **See the rules with pictures:** [Taleborn wish rules gallery](https://claude.ai/artifact/BFsGPTM9Bua7NdoFJkQkAA). Each rule has a before/after pair or examples, the exact prompt, and a Copy button.
 
 ## Install
-1. Download this repository (Code > Download ZIP) and unzip it.
-2. Zip the `taleborn-image-wish` folder on its own.
-3. In Claude, go to **Settings > Capabilities > Skills**, upload that zip, and switch the skill on.
-4. Start a chat and say something like "write me a Taleborn image wish for a 90s cel anime look". Paste your hero's bio first so Claude can build your hero block.
+1. Download **taleborn-image-wish.zip** from the [latest release](https://github.com/VertigoCross/ImageGenerationSkillForClaude/releases/latest) (under Assets). Don't use the green Code > Download ZIP button or the "Source code" zips: Claude won't accept them.
+2. In Claude, go to **Settings > Capabilities > Skills**, upload `taleborn-image-wish.zip` as it is (no need to unzip it), and switch the skill on.
+3. Start a chat and say something like "write me a Taleborn image wish for a 90s cel anime look". Paste your hero's bio first so Claude can build your hero block.
 
 Full walkthrough: [`taleborn-image-wish/GETTING-STARTED.md`](taleborn-image-wish/GETTING-STARTED.md).
 
